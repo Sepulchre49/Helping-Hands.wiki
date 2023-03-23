@@ -35,7 +35,7 @@ Caleb is a junior at California State University East Bay. His professional inte
 Kebron is a computer science student at California State University East Bay. She is currently a third-year computer science student and has completed two coding language classes as well as high-level machine language and assembly classes. Kebron also participates in student STEM clubs such as women in stem and google developer student club. In addition, Kebron is an active employee at Helping Hands Inc. The goal is to build a system where people including college students can receive assistance using friendly robots to fulfill basic daily activities that may be difficult to achieve. As a former college student with a very busy schedule, Kebron is dedicated to assisting in making others’ lives simpler by extending an extra hand using these multi-use robots that are affordable and accessible to everyone.
 
 # E. Strategy
-## OKRs:
+## OKRs
 1. Year 1: Create a Viral Video Showcasing the Robot Prototype
     * By the end of the 3rd quarter, we will have a working prototype that can take the trash can to the curb on garbage night.
     * YouTube video has 1,000,000 views by the end of the year
@@ -49,7 +49,7 @@ Kebron is a computer science student at California State University East Bay. Sh
     * Decrease prices of robot repair components and tools by 10% by the end of the 2nd quarter
     * Reduce the frequency of issues by 50% by fixing/debugging known issues by the end of the third quarter
 
-## Case Study:
+## Case Study
 Tesla is an automobile company that has taken the challenge of humanoid robots. Their first iteration is called the Tesla Bot, which was designed to perform general robotic tasks for humans. They have showcased their robot through live streams and videos gathering many potential customers and investors. As a start-up company, we have learned that we should focus our first year on market. We would need potential investors to fund our project, and doing these videos/presentations would be our start.
 
 ## Differentiating from other Companies
