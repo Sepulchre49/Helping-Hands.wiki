@@ -5,37 +5,39 @@ Here at Helping Hands Inc., we use methods to ensure our prototype is cheap. Ins
 ## Testing our OKRs
 ### Year 1: Create a Viral Video Showcasing the Robot Prototype
 **Experiments**
-* TikTok Experiment: create a sketch on TikTok making the robot run errands around the office and do simple things such as grabbing a coffee from the machine. Or start a day in the life of a robot showing in a 30-second video to a minute what the robot does in the office throughout the day.
-* Instagram Experiment: Create an account on Instagram where we would post selfies and friendly updates of the robot. (Making the account a casual account).
-* Influencer experiment: Inviting influencers to the office to collaborate with the robot on TikTok, Instagram, or YouTube
-Youtube Experiment: Create educational videos each time showing a few details and components of the robot that helps it function (like throwing out some facts people didn't know about the robots).
+* TikTok Experiment: We will create multiple sketches on TikTok to find what people on mainly interested in. These will be 30-second to minute videos showing the robot in action. Mainly, they will be doing simple tasks such as grabbing coffee to throwing out the trash. 
+* Instagram Experiment: We will create a business account on Instagram to post photos and friendly updates on the development of the robot. We want to experiment with the follower-to-like and comment ratio. We want to know that our fans/followers are also engaging with the post to ensure that we are relevant in the tech industry.
+* Influencer Experiment: Our company will invite many influencers to get first-hand experience with using our robot. We want to see if influencers can get raise our relevance and popularity in social media. We are willing to collaborate with anyone well-known on TikTok, Instagram, or YouTube.
+* YouTube Experiment: We want to spread awareness of this emerging technology by creating educational videos. These videos will show some fun facts about the robot's function and the actions it can do. We want to know if the production of these videos will increase the preorder of our robot.
 
 **Tools**
-* Cameras that can capture the content clearly
-* Green rooms and backdrops
-* Computers and software to edit the videos.
+* Marketing Team: Our company needs a team to market our product. They would know the best approach to make Helping Hands Inc. popular and relevant in the industry.
+* Camera Crew: We need professionals to record and take photos of our robot.
+    * Camera: We need cameras to capture clear videos for social media. These cameras can be from our phones to high-quality ones.
+    * Green Screen: This is useful if we want to change the background while staying in the same place. It is convenient for everyone.
+* Editing Team: We need people to edit our videos to make them look professional.
+    * Editing Software: We will use the top of line editing software such as Adobe Premiere Pro. We want to sure the quality of the video is at its best.
 
 ### Year 3: Increase Adoption of Robotic Technology
 **Experiments**
-* To foster greater adoption of robotic technologies, we will host a private promotional party and invite CEOs from various companies as well as heads of government agencies with whom we wish to create partnerships. The purpose of this event will be to showcase our robots and pique interest in buying or leasing them. It will also serve as a promotional tool; if we can impress our guests, they will likely record videos and upload it to social media.
-In order to impress guests, we need to show them that our robots can do useful work. Some event tasks we could let our robots handle would include running the coat check at the door and serving food and drinks to attendees. Furthermore, we will showcase a relay race between a human and one of our robots. The two will perform tasks including moving a heavy barrel up a flight of stairs, delivering a package to a room in the building, unloading a truck full of building materials, and operating an industrial machine such as a forklift or a crane.
-This party will also serve as a way to get impressed parties to become new customers. We will offer discounted leases to all parties who attend. Our goal for this event is to get twenty-five new customers for Helping Hands robotics.
+* Private Promotional Party Experiment: Helping Hands Inc. will host a private promotional party. We will invite CEOs from various companies as well as heads of government agencies with whom we wish to create partnerships. Mainly the event will showcase our robot doing many tasks such as serving food and drinks to attendees, checking the door, and assisting people around the event. Furthermore, we will showcase a relay race between a human and our robots. The two will perform tasks including moving a heavy barrel up a flight of stairs, delivering a package to a room in the building, unloading a truck full of building materials, and operating an industrial machine such as a forklift or a crane. We will offer discounted leases to all parties who attend. The purpose of the event is to get twenty-five new customers for Helping Hands robotics.
 
 **Tools**
-In terms of tools, we can leverage off our board director Professor Andrew Ng to help with the artificial intelligence needed to make our robot perform the tasks needed. Professor Ng founded the Google Brain project, which aims to create research opportunities for Artificial Intelligence, and also offers a very powerful tool in TensorFlow for creating neural networks upon which our system will run. By partnering with Google Brain we may be able to significantly reduce cost and time to develop the AI needed for our robots to run. Additionally, we may be able to leverage off of OpenAI’s supercomputer systems to delegate some of the computing necessary for our robot to run. This would offload the computing responsibilities of our robot, so it can focus on the mechanical actions necessary to execute the task, with a supercomputer AI responsible for deciding which task to perform and how to perform it.
+* Professor Andrew Ng: We are asking Professor Andrew to help with the artificial intelligence needed to make our robot perform the tasks needed. As mentioned, Professor Ng founded the Google Brain project, which aims to create research opportunities for Artificial Intelligence. He also offers a very powerful tool in TensorFlow for creating neural networks upon which our system will run. By partnering with Google Brain we may be able to significantly reduce the cost and time to develop the AI needed for our robots to run.
+* OpenAI: We hope to leverage OpenAI’s supercomputer systems to delegate some of the computing necessary for our robot to run. This would offload the computing responsibilities of our robot, so it can focus on the mechanical actions necessary to execute the task, with a supercomputer AI responsible for deciding which task to perform and how to perform it.
 
 ### Year 4: Reduce the Maintenance Cost of the Robot
 **Experiments**
-* Robot Parts/Tools Supplier Experiment: Used to find a reliable supplier. We want to find a supplier who is cost-effective (by being willing to offer parts at a low price, while keeping quality high)
-* Material Experiment: Used to test various materials of the robot. We want to find a durable material while keeping costs low.
-Robot Torture Experiment: Used to test robot capabilities in extreme heat, cold, humidity, vibration, impact, and fluids. It is to meet the demands of the most challenging environments and applications.
-* Software Error Frequency Experiment: Measure the frequency of bugs in the software before and after the changes are implemented. It is to determine if the target has been reached
-* Repair Experiment: Used to see the time of repairing a robot with standard screws, and without any parts that are not unnecessarily sealed with glue or soldered.
+* Robot Parts/Tools Supplier Experiment: We need to find a reliable and cost-effective supplier. This is for any suppliers who offer parts at a low price while keeping quality high.
+* Material Experiment: The material of the robot can impact its durability. In this experiment, we will test various materials to find a durable material while keeping costs low.
+* Robot Torture Experiment: We need to test the robot's capabilities in extreme heat, cold, humidity, vibration, impact, and fluids. It is to meet the demands of the most challenging environments and applications.
+* Software Error Frequency Experiment: Helping Hands Inc. strives for a "bug-free" robot. To do this, we will measure the frequency of bugs in the software before and after the changes are implemented. It is to determine if the target has been reached
+* Repair Experiment: This experiment is to find the time and cost of repairs. We will compare repairing a robot with only standard screws versus a robot that is unnecessarily sealed with glue or soldered.
 
 **Tools**
-* Various Robot Parts/Tools Suppliers
-* Multitude of Materials
-* Well-Developed Unit Testing Team
+* Various Robot Parts/Tools Suppliers: Many suppliers give us the option to choose out the best one.
+* Multitude of Materials: Testing out many materials allows us to find the best one.
+* Unit Testing Team: For a "bug-free" robot, a unit testing team would be required. They will ensure that there will be little to no bugs in the software.
 * “Robot Torture Test”
     * Environmental Chambers: Robots are under extreme temperatures, humidity, and other 
     * environmental factors
