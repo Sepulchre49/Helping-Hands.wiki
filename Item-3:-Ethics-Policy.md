@@ -1,5 +1,5 @@
 # Item 3: Ethics Policy
-#Core Items:
+Core Items:
 Safety: Safety is our top priority. We design and manufacture robots with safety in mind by considering potential risks and hazards. We also ensure that our robots are safe to operate around humans as there are safety features, user guides, and risk assessments,
 Privacy: We are committed to protecting the privacy of our users. We collect data necessary to operate our robots and use encryption technology to protect our user data. We also obtain user consent for data collection, which can be opted out anytime.
 Transparency: We provide clear information about data collection and address any limitations of the robot. We also welcome any feedback to improve our overall system and product.
