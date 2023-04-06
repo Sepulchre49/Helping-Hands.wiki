@@ -1,13 +1,13 @@
 # Item 3: Ethics Policy
 # Core Items
-**1. Safety** 
+**1. Safety**  
 Safety is our top priority. We design and manufacture robots with safety in mind by considering potential risks and hazards. We also ensure that our robots are safe to operate around humans as there are safety features, user guides, and risk assessments,
-**2. Privacy** 
+**2. Privacy**  
 We are committed to protecting the privacy of our users. We collect data necessary to operate our robots and use encryption technology to protect our user data. We also obtain user consent for data collection, which can be opted out anytime.
-**3. Transparency** 
+**3. Transparency**  
 We provide clear information about data collection and address any limitations of the robot. We also welcome any feedback to improve our overall system and product.
 Fairness: We work to ensure that our robot has no bias and does not discriminate against any individual or group based on race, gender, religion, age, or any other characteristic.
-**4. Sustainability** 
+**4. Sustainability**  
 We are committed to making our robot environmentally-friendly. We do sustainable methods in the design, and manufacturing and our robot by reducing waste, energy consumption, and carbon emission.
 ## Board:
 Robert Playter: (https://www.topionetworks.com/people/robert-playter-5e2eba361dedae5b8e053929 / https://www.crunchbase.com/person/robert-playter):
