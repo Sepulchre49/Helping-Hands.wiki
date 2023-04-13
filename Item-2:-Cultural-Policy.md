@@ -38,13 +38,8 @@ What We Fear:
 
 
 ### Summary
-
-Customer Promise
-
-Passion
-
-Accountability
-
-Teamwork
-
-Innovation
+- Customer Promise
+- Passion
+- Accountability
+- Teamwork
+- Innovation
