@@ -21,7 +21,7 @@ Accountability: We believe in taking ownership/responsibility for our outcomes, 
 ### Motivation
 
 
-What We Love:
+**What We Love:**
 
 - A company where people tend to the need of others
 The employees and the overall company is ethical 
@@ -29,7 +29,7 @@ The employees and the overall company is ethical
 - In an Inclusive environment where no one is left out, furthermore, people with different backgrounds and experiences are encouraged to assist the company
 - Collaborative - Since the work is hands-on, it requires the collaboration of teams.
 
-What We Fear:
+**What We Fear:**
 
 - Being unethical - lying or being dishonest
 - Unorganized environment - Projects often get lost or get mixed up
