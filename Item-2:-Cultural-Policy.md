@@ -1,6 +1,6 @@
 # Core Values
 
-## Company Reputation
+### Company Reputation
 
 We want the public to see our company as making the world a better place. We want people to be glad to see our robots. When people, companies, or governments need a helping hand, they should think of us first.
 
@@ -18,7 +18,7 @@ Accountability: We believe in taking ownership/responsibility for our outcomes, 
 - Integrity: We believe in honesty, transparency, and ethical behavior for our company.
 
 
-B. Motivation
+### Motivation
 
 
 What We Love:
@@ -37,7 +37,7 @@ What We Fear:
 - Unhealthy competition
 
 
-C. Summary
+### Summary
 
 Customer Promise
 
