@@ -1,8 +1,6 @@
-#Core Values
+# Core Values
 
-
-##Company Reputation
-
+## Company Reputation
 
 We want the public to see our company as making the world a better place. We want people to be glad to see our robots. When people, companies, or governments need a helping hand, they should think of us first.
 
