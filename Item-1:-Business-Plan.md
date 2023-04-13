@@ -31,6 +31,7 @@ Eugene is the Co-Founder of Helping Hands Inc. He is currently pursuing his Bach
 ## Caleb 
 
 Caleb is a junior at California State University East Bay. His professional interests include artificial intelligence, games, and cyber security. He also works as a STEM tutor for the MESA program at Mission College; he is passionate about helping people understand calculus and computer science concepts and prides himself on being a patient, compassionate teacher. Caleb dreams of a world where intelligent robots can help humans make a better, more equitable world.
+<br>
 <img src="https://user-images.githubusercontent.com/25937672/231652637-30f2b6b2-12bb-4479-87d9-d488e0f444f3.jpeg" width="150" height="150"/>
 
 ## Kebron
