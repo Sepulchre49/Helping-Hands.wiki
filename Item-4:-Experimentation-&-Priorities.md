@@ -29,7 +29,7 @@ These results will also help us shape the narrative regarding our technology and
 
 **Tools**
 * YouTube: We can post our survey as a YouTube advert to get data from the general population on their attitudes towards robotics. We can put this advertisement on both our videos & high view-count videos
-* Google Surveys: We can use this to create our business-tailored survey and send it out 
+* Google Surveys: We can use this to create our business-tailored survey and send it out to business partners we'd like to attract
 * Google Brain: We are asking Professor Andrew to help with the artificial intelligence needed to make our robot perform the tasks needed. As mentioned, Professor Ng founded the Google Brain project, which aims to create research opportunities for Artificial Intelligence. He also offers a very powerful tool in TensorFlow for creating neural networks upon which our system will run. By partnering with Google Brain we may be able to significantly reduce the cost and time to develop the AI needed for our robots to run.
 * OpenAI: We hope to leverage OpenAI’s supercomputer systems to delegate some of the computing necessary for our robot to run. This would offload the computing responsibilities of our robot, so it can focus on the mechanical actions necessary to execute the task, with a supercomputer AI responsible for deciding which task to perform and how to perform it.
 
