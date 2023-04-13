@@ -28,6 +28,8 @@ These results will also help us shape the narrative regarding our technology and
 * Private Promotional Party Experiment: Helping Hands Inc. will host a private promotional party. We will invite CEOs from various companies as well as heads of government agencies with whom we wish to create partnerships. Mainly the event will showcase our robot doing many tasks such as serving food and drinks to attendees, checking the door, and assisting people around the event. Furthermore, we will showcase a relay race between a human and our robots. The two will perform tasks including moving a heavy barrel up a flight of stairs, delivering a package to a room in the building, unloading a truck full of building materials, and operating an industrial machine such as a forklift or a crane. We will offer discounted leases to all parties who attend. The purpose of the event is to get twenty-five new customers for Helping Hands robotics.
 
 **Tools**
+* YouTube: We can post our survey as a YouTube advert to get data from the general population on their attitudes towards robotics. We can put this advertisement on both our videos & high view-count videos
+* Google Surveys: We can use this to create our business-tailored survey and send it out 
 * Google Brain: We are asking Professor Andrew to help with the artificial intelligence needed to make our robot perform the tasks needed. As mentioned, Professor Ng founded the Google Brain project, which aims to create research opportunities for Artificial Intelligence. He also offers a very powerful tool in TensorFlow for creating neural networks upon which our system will run. By partnering with Google Brain we may be able to significantly reduce the cost and time to develop the AI needed for our robots to run.
 * OpenAI: We hope to leverage OpenAI’s supercomputer systems to delegate some of the computing necessary for our robot to run. This would offload the computing responsibilities of our robot, so it can focus on the mechanical actions necessary to execute the task, with a supercomputer AI responsible for deciding which task to perform and how to perform it.
 
@@ -56,5 +58,3 @@ Customers can take home an experimental robot for a 6 months period. These robot
 1. Create a Viral Video Showcasing the Robot Prototype (Highest): Creating a video will show as a marketing strategy since it allows people to know that we are creating robots to make lives easier. This will get potential customers and investors to fund our research for better robots and ease of access.
 2. Reduce the Maintenance Cost of the Robot: Fixing a robot does not come cheap. We want to make sure that robots are cheap to fix and also durable for people.
 3. Increase Adoption of Robotic Technology (Lowest): We want many people to have our robot, since a more “efficient” and “easier” life.
-
-
