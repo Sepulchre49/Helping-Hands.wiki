@@ -27,6 +27,9 @@ As college students with busy schedules, we do not have time for cooking, cleani
 # D. Teams
 ## Eugene Vuong
 Eugene is the Co-Founder of Helping Hands Inc. He is currently pursuing his Bachelor’s degree in Computer Science from Cal State University East Bay. Eugene works for the University Advancement team as a student assistant. During his job, he manages and cleans up the database containing Alumni information. He even went above and beyond by creating a web scraper that automates the updates of constituent’s mailing addresses, which reduced the repetitive task done by humans and improves the team’s efficiency. Eugene is known to be detailed-oriented, meaning he pays attention to the small things. During work, he would recognize patterns that many might be oblivious to. He is also a creative thinker, meaning he always thinks outside the box. From initiative, he has brainstormed large, various ideas and examined how the solution would fit into the scope of the goal. These skills and experiences have allowed Helping Hands Inc to become how it is today.
+<br>
+<img src="https://media.licdn.com/dms/image/C5603AQFeEhZW4mAhJQ/profile-displayphoto-shrink_800_800/0/1659638311614?e=1687392000&v=beta&t=W5FT-iezs4SLkgjglgTdMNQcqr5aqB3kbxorAyVoRzo"  width="150" height="150">
+
 
 ## Caleb 
 
