@@ -42,8 +42,7 @@ Caleb is a junior at California State University East Bay. His professional inte
 
 Kebron is a computer science student at California State University East Bay. She is currently a third-year computer science student and has completed two coding language classes as well as high-level machine language and assembly classes. Kebron also participates in student STEM clubs such as women in stem and google developer student club. In addition, Kebron is an active employee at Helping Hands Inc. The goal is to build a system where people including college students can receive assistance using friendly robots to fulfill basic daily activities that may be difficult to achieve. As a former college student with a very busy schedule, Kebron is dedicated to assisting in making others’ lives simpler by extending an extra hand using these multi-use robots that are affordable and accessible to everyone.
 <br>
-<![IMG-6595](https://user-images.githubusercontent.com/98193620/233161712-87aa4acd-f82d-4c88-bc78-2bf39d0a48a8.PNG)>
-
+<img src="https://user-images.githubusercontent.com/67299996/233220916-702cb6ad-088d-4649-a5a4-5a7243d6fe46.png" width="150" height="150"/>
 
 # E. Strategy
 ## OKRs
