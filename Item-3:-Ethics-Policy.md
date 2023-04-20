@@ -1,14 +1,10 @@
 # Item 3: Ethics Policy
-# Core Items:
-**1. Safety:** Our robots are designed and manufactured with safety in mind. We consider potential risks and hazards to ensure that our product is safe around humans. On top of that, we implement safety features, user guides, and risk assessments.
-
-**2. Privacy:** Protecting the privacy of our users is our goal. We collect the necessary data to operate our robot and use encryption technology to protect our users. We ask users for consent for data collection, which can be opted out anytime.
-
-**3. Transparency:** We are open and honest when it comes to business decisions by disclosing any relevant information.
-
-**4. Fairness:** We ensure that our robot contains no bias. Our trained dataset does not discriminate against any individual or group.
-
-**5. Sustainability:** We are committed to making our robot environmentally-friendy. We do sustainable methods in the design, and manufacturing and our robot by reducing waste, energy consumption, and carbon emission.
+## Core Items
+* Safety: Our robots are designed and manufactured with safety in mind. We consider potential risks and hazards to ensure that our product is safe around humans. On top of that, we implement safety features, user guides, and risk assessments.
+* Privacy: Protecting the privacy of our users is our goal. We collect the necessary data to operate our robot and use encryption technology to protect our users. We ask users for consent for data collection, which can be opted out anytime.
+* Transparency: We are open and honest when it comes to business decisions by disclosing any relevant information.
+* Fairness: We ensure that our robot contains no bias. Our trained dataset does not discriminate against any individual or group.
+* Sustainability: We are committed to making our robot environmentally-friendy. We do sustainable methods in the design, and manufacturing and our robot by reducing waste, energy consumption, and carbon emission.
 
 ## Board:
 ### Robert Playter
