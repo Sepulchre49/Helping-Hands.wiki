@@ -6,7 +6,7 @@
 * Fairness: We ensure that our robot contains no bias. Our trained dataset does not discriminate against any individual or group.
 * Sustainability: We are committed to making our robot environmentally-friendy. We do sustainable methods in the design, and manufacturing and our robot by reducing waste, energy consumption, and carbon emission.
 
-## Board:
+## Board
 ### Robert Playter
 Robert Playter is the Chief Executive Officer of Boston Dynamics. He joined the company early on, after writing a thesis on “Passive Dyamics in the Control of Gymanatic Maneuvers.” Playter hung with the company through many changes, including when the company purchased Boston Dynamics in 2013 and when the company switched hands to SoftBank. With this experience, he is very suitable for the board at Helping Hands Inc, having 30 years of experience developing robots and leading PETMAN and Altas projects. In addition, he had a Ph.D. in Aeronautical Engineering from MIT in 1994 and programmed a robot to do the world's first 3D robotic somersault. Overall, he is a great fit for our job, allowing Helping Hands Inc to be one step closer to achieving our common goal. (https://www.topionetworks.com/people/robert-playter-5e2eba361dedae5b8e053929 / https://www.crunchbase.com/person/robert-playter)
 
