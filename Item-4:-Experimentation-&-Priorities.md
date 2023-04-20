@@ -25,13 +25,13 @@ Here at Helping Hands Inc., we use methods to ensure our prototype is cheap. Ins
 
 
 ### Year 3: Increase Adoption of Robotic Technology
-#### Experiments
-#### Survey
+**Experiments**
+Survey
 We will send out a survey to a potential business partners and customers to gauge their attitudes towards using robots to increase business profitability
 * This survey will include questions such as “I am eager to incorporate robots into my business”, “I am likely to adopt robotic technology in the next three years”, “I am concerned about how robotic technology will affect my company’s image”, and “I am concerned about the impact that using robotics may have on my labor force”
 * All questions will be scored from 0 to 5, and the results will help us determine the best way to promote our technology
     * These results will also help us shape the narrative regarding our technology and its place in society
-#### Private Promotional Party Experiment
+Private Promotional Party Experiment
 Helping Hands Inc. will host a private promotional party. We will invite CEOs from various companies as well as heads of government agencies with whom we wish to create partnerships. 
 * The event will showcase our robot doing many tasks such as serving food and drinks to attendees, checking the door, and assisting people around the event. 
 * Furthermore, we will showcase a relay race between a human and our robots. 
@@ -42,10 +42,6 @@ We want to pique the interest of our guests in buying or leasing them.
 It will serve as a promotional tool since we want to impress our guests. They will likely record videos and upload them to social media.
 Goal:
 We want to get twenty-five new customers for Helping Hands robotics.
-
-**Tools**
-* Google Brain: We are asking Professor Andrew to help with the artificial intelligence needed to make our robot perform the tasks needed. As mentioned, Professor Ng founded the Google Brain project, which aims to create research opportunities for Artificial Intelligence. He also offers a very powerful tool in TensorFlow for creating neural networks upon which our system will run. By partnering with Google Brain we may be able to significantly reduce the cost and time to develop the AI needed for our robots to run.
-* OpenAI: We hope to leverage OpenAI’s supercomputer systems to delegate some of the computing necessary for our robot to run. This would offload the computing responsibilities of our robot, so it can focus on the mechanical actions necessary to execute the task, with a supercomputer AI responsible for deciding which task to perform and how to perform it.
 
 **Tools**
 * Google Brain: We are asking Professor Andrew to help with the artificial intelligence needed to make our robot perform the tasks needed. As mentioned, Professor Ng founded the Google Brain project, which aims to create research opportunities for Artificial Intelligence. He also offers a very powerful tool in TensorFlow for creating neural networks upon which our system will run. By partnering with Google Brain we may be able to significantly reduce the cost and time to develop the AI needed for our robots to run.
