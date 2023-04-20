@@ -70,4 +70,4 @@ Tesla is an automobile company that has taken the challenge of humanoid robots. 
 Here at Helping Hands Inc., we hope to give out the best product while being aware of the price. We would want everyone to have these robots to make their lives a whole lot easier.
 
 # F. Slogan
-`What is your time worth to you`
+`What is your time worth to you?
