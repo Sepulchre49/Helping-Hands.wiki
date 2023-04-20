@@ -14,9 +14,13 @@ Helping Hands Inc.
 As college students with busy schedules, we do not have time for cooking, cleaning cars, and doing laundry. A robot doing things can make our lives much more manageable.
 
 ## 3. Purpose/Value/Mission & Key Questions
+### Purpose/Value/Mission
 * Purpose: We strive to make humans’ lives easier by lending a helping (robotic) hand.
 * Value: We value our customer’s time. We live in a fast, constantly evolving world. Things fall through the cracks in our lives, but that shouldn’t mean we can’t find time to do the things we love and appreciate what it means to be human.
 * Mission: Our mission is to create a better world where humans are able to have more free time on their schedule and lighten their load. We also want to make these robots accessible to households.
+### Key Questions
+1. What tasks are appropriate for a robot to do?
+2. What are the risks and challenges that the startup may face?
 
 # C. External Opportunities
 * Government Funding/Labor-Intensive Based Company Investing
@@ -27,7 +31,7 @@ As college students with busy schedules, we do not have time for cooking, cleani
 
 # D. Teams
 ## Eugene Vuong
-Eugene is the Co-Founder of Helping Hands Inc. He is currently pursuing his Bachelor’s degree in Computer Science from Cal State University East Bay. Eugene works for the University Advancement team as a student assistant. During his job, he manages and cleans up the database containing Alumni information. He even went above and beyond by creating a web scraper that automates the updates of constituent’s mailing addresses, which reduced the repetitive task done by humans and improves the team’s efficiency. Eugene is known to be detailed-oriented, meaning he pays attention to the small things. During work, he would recognize patterns that many might be oblivious to. He is also a creative thinker, meaning he always thinks outside the box. From initiative, he has brainstormed large, various ideas and examined how the solution would fit into the scope of the goal. These skills and experiences have allowed Helping Hands Inc to become how it is today.
+Eugene is currently pursuing his Bachelor’s degree in Computer Science from Cal State University East Bay. Eugene works for the University Advancement team as a student assistant. During his job, he manages and cleans up the database containing Alumni information. He even went above and beyond by creating a web scraper that automates the updates of constituent’s mailing addresses, which reduced the repetitive task done by humans and improves the team’s efficiency. Eugene is known to be detailed-oriented, meaning he pays attention to the small things. During work, he would recognize patterns that many might be oblivious to. He is also a creative thinker, meaning he always thinks outside the box. From initiative, he has brainstormed large, various ideas and examined how the solution would fit into the scope of the goal. These skills and experiences can bring a big impact on Helping Hands Inc and the robotic industry.
 <br>
 <img src="https://media.licdn.com/dms/image/C5603AQFeEhZW4mAhJQ/profile-displayphoto-shrink_800_800/0/1659638311614?e=1687392000&v=beta&t=W5FT-iezs4SLkgjglgTdMNQcqr5aqB3kbxorAyVoRzo"  width="150" height="150">
 
@@ -66,4 +70,4 @@ Tesla is an automobile company that has taken the challenge of humanoid robots. 
 Here at Helping Hands Inc., we hope to give out the best product while being aware of the price. We would want everyone to have these robots to make their lives a whole lot easier.
 
 # F. Slogan
-> What is your time worth to you?
+`What is your time worth to you`
