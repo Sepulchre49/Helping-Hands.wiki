@@ -24,7 +24,7 @@ The employees and the overall company is ethical
 * Employees that are not reliable and not in a timely manner when completing projects are
 * Unhealthy competition
 
-# Summary
+# C. Summary
 * Customer Promise
 * Passion
 * Accountability
