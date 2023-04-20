@@ -58,6 +58,7 @@ Here at Helping Hands Inc., we use methods to ensure our prototype is cheap. Ins
 Customers can take home an experimental robot for a 6 months period. These robots are modified to different features (different materials, suppliers). After the 6 month period, they have to return the robot to Helping Hands Inc. We will interview these customers about the experience they had with the robot. We will also inspect any damages to keep in consideration when creating our final products/another revision.
 
 # B. Priorities
+Rating Highest to Lowest
 1. Create a Viral Video Showcasing the Robot Prototype (Highest): Creating a video will show as a marketing strategy since it allows people to know that we are creating robots to make lives easier. This will get potential customers and investors to fund our research for better robots and ease of access.
 2. Reduce the Maintenance Cost of the Robot: Fixing a robot does not come cheap. We want to make sure that robots are cheap to fix and also durable for people.
 3. Increase Adoption of Robotic Technology (Lowest): We want many people to have our robot since it can make their lives more efficient and easier.
