@@ -6,9 +6,9 @@ Helping Hands Inc. will use methods to ensure our prototype is cheap. Instead of
 ### Year 1: Create a Viral Video Showcasing the Robot Prototype
 **Experiment**
 1. Create 5 videos about the robot ranging from 30 seconds to 1 minute.
-2. Gather 20 people with different demographics and market the watch each video.
+2. Gather 20 people with different demographics and make them watch each video.
 3. After they are finished watching the video, make them answer the following:
-   1. Rate each video 1 - 10
+   1. Rate each video 1 - 10.
    2. Which video is the most intriguing to you?
    3. What aspects made the video interesting?
    4. Any feedback you would give regarding the video and how we are handling the social media?
