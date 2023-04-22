@@ -29,7 +29,7 @@ Helping Hands Inc. will use methods to ensure our prototype is cheap. Instead of
 1. Survey Experiment: We will send out a survey to a potential business partners and customers to gauge their attitudes towards using robots to increase business profitability
    * This survey will include questions such as “I am eager to incorporate robots into my business”, “I am likely to adopt robotic technology in the next three years”, “I am concerned about how robotic technology will affect my company’s image”, and “I am concerned about the impact that using robotics may have on my labor force”
    * All questions will be scored from 0 to 5, and the results will help us determine the best way to promote our technology
-      * These results will also help us shape the narrative regarding our technology and its place in society
+   * These results will also help us shape the narrative regarding our technology and its place in society
 2. Private Promotional Party Experiment: Helping Hands Inc. will host a private promotional party. We will invite CEOs from various companies as well as heads of government agencies with whom we wish to create partnerships. 
    * The event will showcase our robot doing many tasks such as serving food and drinks to attendees, checking the door, and assisting people around the event. 
    * Furthermore, we will showcase a relay race between a human and our robots. 
