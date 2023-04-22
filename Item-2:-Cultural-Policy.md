@@ -24,9 +24,10 @@ We want the public to see our company as making the world a better place. We wan
 * Unhealthy competition
 
 # C. Summary
-To summarize our company in six words, we choose:
-* Customer Promise
-* Passion
-* Accountability
-* Teamwork
-* Innovation
+To summarize our company in six words, we are:
+* Visionary
+* Inclusive
+* Passionate
+* Accountable
+* Collaborative
+* Innovative
