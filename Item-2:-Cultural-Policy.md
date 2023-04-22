@@ -12,19 +12,19 @@ We want the public to see our company as making the world a better place. We wan
 
 # B. Motivation
 ## What We Love
-* A company where people tend to the need of others
-The employees and the overall company is ethical 
+* A company culture where people tend to the need of others
 * A team with shared goals, values, and inspiration (which is to create assistance for people in different economic states, companies, and governments).
-* In an Inclusive environment where no one is left out, furthermore, people with different backgrounds and experiences are encouraged to assist the company
-* Collaborative - Since the work is hands-on, it requires the collaboration of teams.
+* In an inclusive environment where no one is left out. People of diverse backgrounds and experiences are welcomed and encouraged
+* Collaboration: Our work is hands-on, it requires the intellectual collaboration of all our teams.
 
 ## What We Fear
-* Being unethical - lying or being dishonest
-* Unorganized environment - Projects often get lost or get mixed up
-* Employees that are not reliable and not in a timely manner when completing projects are
+* Lying, dishonesty
+* Disorganization: chaotic environments jeopardize our goals
+* Unreliable employees
 * Unhealthy competition
 
 # C. Summary
+To summarize our company in six words, we choose:
 * Customer Promise
 * Passion
 * Accountability
