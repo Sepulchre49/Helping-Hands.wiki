@@ -50,7 +50,7 @@ Helping Hands Inc. will use methods to ensure our prototype is cheap. Instead of
 **Experiment**
 1. Gather feedback from 500 individuals who have experienced mechanical or software issues.
 2. Ask them to fill out a survey with the following questions:
-   1. Did you hire a reaper to address the problem? If so, ask how much they paid for the cost of the repair.
+   1. Did you hire a repairer to address the problem? If so, ask how much they paid for the cost of the repair.
    2. Did you experience any further issues with the robot after the repair was completed?
    3. How often do you use the robot?
    4. How long have you owned the robot?
