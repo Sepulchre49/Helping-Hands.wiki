@@ -65,7 +65,7 @@ Helping Hands Inc. will use methods to ensure our prototype is cheap. Instead of
 * Mechanical Engineering Team: We would need a team of mechanical engineers to fix any hardware/mechanical-related issues.
 
 ### Customer
-Customers can take home an experimental robot for a 6 months period. These robots are modified to different features (different materials, suppliers). After the 6 month period, they have to return the robot to Helping Hands Inc. We will interview these customers about the experience they had with the robot. We will also inspect any damages to keep in consideration when creating our final products/another revision.
+Customers can take home an experimental robot for a 6 months period. These robots are modified with different features (different materials, suppliers). After the 6 month period, they have to return the robot to Helping Hands Inc. We will interview these customers about the experience they had with the robot. We will also inspect any damages to keep in consideration when creating our final products/another revision.
 
 # B. Priorities
 Rating Highest to Lowest
