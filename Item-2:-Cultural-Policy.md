@@ -5,7 +5,7 @@ We want the public to see our company as making the world a better place. We wan
 ## Details
 * Promise to Customers: We thrive to create bonds with our customers by staying true to our words and putting them first in everything we do.
 * Passion: We are dedicated to learning new things, ensuring that we always come out on top.
-Accountability: We believe in taking ownership/responsibility for our outcomes, and becoming transparent about failures.
+* Accountability: We believe in taking ownership/responsibility for our outcomes, and becoming transparent about failures.
 * Teamwork: Communication, cooperation, and cooperation is an important part of our team. We all believe that working together will lead us to achieve our common goal.
 * Innovation: We push for better ways of doing things by serving clients, and employees and by outside-the-box thinking.
 * Integrity: We believe in honesty, transparency, and ethical behavior for our company.
