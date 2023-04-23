@@ -29,15 +29,14 @@ Helping Hands Inc. will use methods to ensure our prototype is cheap. Instead of
       3. I am concerned about how robotic technology will affect my company’s image
       4. I am concerned about the impact that using robotics may have on my labor force”
    * These results will help us determine the best way to promote our technology and shape the narrative regarding its place in society
-2. Private Promotional Party Experiment: Helping Hands Inc. will host a private promotional party. We will invite CEOs from various companies as well as heads of government agencies with whom we wish to create partnerships. 
-   * The event will showcase our robot doing many tasks such as serving food and drinks to attendees, checking the door, and assisting people around the event. 
-   * Furthermore, we will showcase a relay race between a human and our robots. 
-   * The two will perform tasks including moving a heavy barrel up a flight of stairs, delivering a package to a room in the building, unloading a truck full of building materials, and operating an industrial machine such as a forklift or a crane. 
-   * We will offer discounted leases to all parties who attend.
+2. Private Promotional Party Experiment: Helping Hands Inc. will host a private promotional party. We will invite CEOs from various companies as well as heads of government agencies with whom we wish to create partnerships. We will offer discounted leases to all parties who attend.
+   * The event will showcase:
+      * Our robots doing many event-related tasks (such as serving food and drinks to attendees, checking the door, etc.) 
+      * A relay race between a human and our robots. 
+      * A human and our robot performing tasks (delivering a package to a room in the building, unloading a truck full of building materials, etc.)
    * Purpose:
       * We want to pique the interest of our guests in buying or leasing them. 
-      * It will serve as a promotional tool since we want to impress our guests.
-      * They will likely record videos and upload them to social media.
+      * It will be a promotional tool since we want to impress our guests.
    * Goal:
       * We want to get twenty-five new customers for Helping Hands robotics. <br>
 
