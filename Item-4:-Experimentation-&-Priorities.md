@@ -18,18 +18,17 @@ Helping Hands Inc. will use methods to ensure our prototype is cheap. Instead of
 **Tools**
 * Marketing Team: Our company needs a team to market our product. They would know the best approach to make Helping Hands Inc. popular and relevant in the industry.
 * Camera Crew: We need professionals to record and take photos of our robot.
-    * Camera: We need cameras to capture clear videos for social media. These cameras can be from our phones to high-quality ones.
-    * Green Screen: This is useful if we want to change the background while staying in the same place. It is convenient for everyone.
 * Editing Team: We need people to edit our videos to make them look professional.
-    * Editing Software: We will use the top of line editing software such as Adobe Premiere Pro. We want to sure the quality of the video is at its best.
-
 
 ### Year 3: Increase Adoption of Robotic Technology
 **Experiments**
 1. Survey Experiment: We will send out a survey to a potential business partners and customers to gauge their attitudes towards using robots to increase business profitability
-   * This survey will include questions such as “I am eager to incorporate robots into my business”, “I am likely to adopt robotic technology in the next three years”, “I am concerned about how robotic technology will affect my company’s image”, and “I am concerned about the impact that using robotics may have on my labor force”
-   * All questions will be scored from 0 to 5, and the results will help us determine the best way to promote our technology
-   * These results will also help us shape the narrative regarding our technology and its place in society
+   * This survey will include questions (scored from 0 to 5) such as:
+      1. I am eager to incorporate robots into my business
+      2. I am likely to adopt robotic technology in the next three years
+      3. I am concerned about how robotic technology will affect my company’s image
+      4. I am concerned about the impact that using robotics may have on my labor force”
+   * These results will help us determine the best way to promote our technology and shape the narrative regarding its place in society
 2. Private Promotional Party Experiment: Helping Hands Inc. will host a private promotional party. We will invite CEOs from various companies as well as heads of government agencies with whom we wish to create partnerships. 
    * The event will showcase our robot doing many tasks such as serving food and drinks to attendees, checking the door, and assisting people around the event. 
    * Furthermore, we will showcase a relay race between a human and our robots. 
