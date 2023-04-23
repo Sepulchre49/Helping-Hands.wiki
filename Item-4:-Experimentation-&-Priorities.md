@@ -27,7 +27,7 @@ Helping Hands Inc. will use methods to ensure our prototype is cheap. Instead of
       1. I am eager to incorporate robots into my business
       2. I am likely to adopt robotic technology in the next three years
       3. I am concerned about how robotic technology will affect my company’s image
-      4. I am concerned about the impact that using robotics may have on my labor force”
+      4. I am concerned about the impact that using robotics may have on my labor force
    * These results will help us determine the best way to promote our technology and shape the narrative regarding its place in society
 2. Private Promotional Party Experiment: Helping Hands Inc. will host a private promotional party. We will invite CEOs from various companies as well as heads of government agencies with whom we wish to create partnerships. We will offer discounted leases to all parties who attend.
    * The event will showcase:
