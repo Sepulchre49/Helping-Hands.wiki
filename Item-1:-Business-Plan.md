@@ -36,13 +36,13 @@ Eugene is currently pursuing his Bachelor’s degree in Computer Science from Ca
 <img src="https://media.licdn.com/dms/image/C5603AQFeEhZW4mAhJQ/profile-displayphoto-shrink_800_800/0/1659638311614?e=1687392000&v=beta&t=W5FT-iezs4SLkgjglgTdMNQcqr5aqB3kbxorAyVoRzo"  width="150" height="150">
 
 
-## Caleb 
+## Caleb Fringer
 
 Caleb is a junior at California State University East Bay. His professional interests include artificial intelligence, games, and cyber security. He also works as a STEM tutor for the MESA program at Mission College; he is passionate about helping people understand calculus and computer science concepts and prides himself on being a patient, compassionate teacher. Caleb dreams of a world where intelligent robots can help humans make a better, more equitable world.
 <br>
 <img src="https://user-images.githubusercontent.com/25937672/231652637-30f2b6b2-12bb-4479-87d9-d488e0f444f3.jpeg" width="150" height="150"/>
 
-## Kebron
+## Kebron Afework
 
 Kebron is a computer science student at California State University East Bay. She is currently a third-year computer science student and has completed two coding language classes as well as high-level machine language and assembly classes. Kebron also participates in student STEM clubs such as women in stem and google developer student club. In addition, Kebron is an active employee at Helping Hands Inc. The goal is to build a system where people including college students can receive assistance using friendly robots to fulfill basic daily activities that may be difficult to achieve. As a former college student with a very busy schedule, Kebron is dedicated to assisting in making others’ lives simpler by extending an extra hand using these multi-use robots that are affordable and accessible to everyone.
 <br>
